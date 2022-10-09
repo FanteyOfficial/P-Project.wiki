@@ -14,6 +14,12 @@ For models we've used Blender and some free Assets from Unity Asset Store.
 
 ***
 
+### Trailer links:
+* First trailer: https://www.youtube.com/watch?v=mP7b6w2pMKA
+* Second trailer: https://youtu.be/VIvAl5w9xXY
+
+***
+
 ## Project realized by:
 * Lorenzo D'Aniello
 * Filippo Zini
